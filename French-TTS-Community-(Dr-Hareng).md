@@ -1,1 +1,1 @@
-All the maps from this community are available in [this TTS mod](Le mod TTS pour les maps (elles y seront après les inscriptions) https://steamcommunity.com/sharedfiles/filedetails/?id=2985092011).
+All the maps from this community are available in [this TTS mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2985092011).
