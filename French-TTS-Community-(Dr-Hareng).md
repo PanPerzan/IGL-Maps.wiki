@@ -1,1 +1,0 @@
-All the maps from this community are available in [this TTS mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2985092011).
