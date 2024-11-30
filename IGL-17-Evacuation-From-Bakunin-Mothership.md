@@ -1,4 +1,4 @@
-[JSON downloadable here !](https://github.com/PanPerzan/IGL-Maps/blob/main/maps/IGL-17-maps-propositions/SET_Evacuation from Bakunin Mothership V16_CrazyNomad.json)
+[JSON downloadable here !](https://github.com/PanPerzan/IGL-Maps/blob/main/maps/IGL-17-maps-propositions/SET_Evacuation_from_Bakunin_Mothership_V16_CrazyNomad.json)
 
 Map by CrazyNomad.
 
