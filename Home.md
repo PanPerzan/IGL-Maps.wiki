@@ -5,3 +5,6 @@ The goal here is to centralize maps for the Infinity TTS module, as well as desc
 The communities : 
 * [[IGL Community]]
 * [[French TTS Community]]
+
+Help : 
+* [[Reporting-issues]]
