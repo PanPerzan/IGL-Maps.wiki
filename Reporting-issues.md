@@ -8,5 +8,10 @@ Here is the process to follow.
 ![Issues menu](https://github.com/PanPerzan/IGL-Maps/blob/main/pictures/wiki/create_issue_02.png)
 
 2. Create a new Issue
- 
-## IN PROGRESS
+![New issue button](https://github.com/PanPerzan/IGL-Maps/blob/main/pictures/wiki/create_issue_03.png)
+
+3. Fill the form, drag the screenshot (you may assign the issue and even specify the kind of problem)
+![New issue button](https://github.com/PanPerzan/IGL-Maps/blob/main/pictures/wiki/create_issue_04.png)
+
+The issue now apears in the issue list and is know to people.
+![New issue button](https://github.com/PanPerzan/IGL-Maps/blob/main/pictures/wiki/create_issue_05.png)
