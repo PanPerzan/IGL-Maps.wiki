@@ -9,9 +9,9 @@ Screenshots :
 ![Side2](https://github.com/PanPerzan/IGL-Maps/blob/main/pictures/maps/CompoundEntrance/side_02.png)
 
 Blue DZ perspective : 
-![Side1](https://github.com/PanPerzan/IGL-Maps/blob/main/pictures/maps/CompoundEntrance/blue_DZ_perspective_01.png)
-![Side2](https://github.com/PanPerzan/IGL-Maps/blob/main/pictures/maps/CompoundEntrance/blue_DZ_perspective_02.png)
+![BlueDZ1](https://github.com/PanPerzan/IGL-Maps/blob/main/pictures/maps/CompoundEntrance/blue_DZ_perspective_01.png)
+![BlueDZ2](https://github.com/PanPerzan/IGL-Maps/blob/main/pictures/maps/CompoundEntrance/blue_DZ_perspective_02.png)
 
 Red DZ perspective : 
-![Side1](https://github.com/PanPerzan/IGL-Maps/blob/main/pictures/maps/CompoundEntrance/red_DZ_perspective_01.png)
-![Side2](https://github.com/PanPerzan/IGL-Maps/blob/main/pictures/maps/CompoundEntrance/red_DZ_perspective_02.png)
+![RedDZ1](https://github.com/PanPerzan/IGL-Maps/blob/main/pictures/maps/CompoundEntrance/red_DZ_perspective_01.png)
+![RedDZ2](https://github.com/PanPerzan/IGL-Maps/blob/main/pictures/maps/CompoundEntrance/red_DZ_perspective_02.png)
